@@ -1,0 +1,14 @@
+{
+  "name": "hrpayroll-portfolio",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Privacy-safe payroll engineering portfolio with synthetic data",
+  "engines": { "node": ">=24.0.0" },
+  "scripts": {
+    "demo": "node examples/demo.ts",
+    "test": "node --test tests/*.test.ts",
+    "preview": "node scripts/render-preview.ts",
+    "check:publication": "node scripts/check-publication.ts"
+  }
+}
